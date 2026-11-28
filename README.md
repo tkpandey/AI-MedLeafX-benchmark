@@ -1,6 +1,6 @@
 # AI-MedLeafX leakage-free benchmark
 
-Code and data splits for: Pandey TK, Dwivedi M, Rai D, Patel SK. "Lightweight and Explainable Deep Learning for Joint Species and Disease Identification of Medicinal Plant Leaves: A Leakage-Free Benchmark on the AI-MedLeafX Dataset" 
+Code and data splits for:"Lightweight and Explainable Deep Learning for Joint Species and Disease Identification of Medicinal Plant Leaves: A Leakage-Free Benchmark on the AI-MedLeafX Dataset" 
 
 ## Contents
 - `AI-MedLeafX_Experiments_with_Leakage_Test.ipynb` – complete pipeline (Google Colab): duplicate screening, stratified split, training of MobileNetV2, EfficientNet-B0, ResNet50 and DenseNet121, evaluation, McNemar tests, CPU latency, Grad-CAM, leakage experiment
