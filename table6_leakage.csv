@@ -1,0 +1,5 @@
+setup,test_images,accuracy,macro_f1,gain_vs_A_points
+A_leakage_free (paper),1604,0.9857,0.9857,0.0
+B_no_dedup,1629,0.9797,0.9797,-0.5958
+C_with_augmented,3579,0.9891,0.9889,0.3403
+C_with_augmented (original test images only),1659,0.9898,0.9893,0.4053
